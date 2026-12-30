@@ -1,0 +1,12 @@
+{
+  "name": "skeleton-wizard-multiplayer-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Four-player Forest multiplayer test server for Skeleton Wizard",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
